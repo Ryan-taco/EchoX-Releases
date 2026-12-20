@@ -1,5 +1,11 @@
 # 版本记录
 
+## [v0.2.1 · 安装目录修正](https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.2.1)
+
+修正默认和自选文件夹尚不存在时的路径校验。首次安装请选择本版，跳过 0.2.0。
+
+SHA-256  `20bbc2d60e9fd2853b4f971af5cfaeda88844cd4cc63db0c6a2aad68285a921d`
+
 ## [v0.2.0 · Windows 体验版](https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.2.0)
 
 全新安装时，路径栏默认为空。可以浏览文件夹、输入完整路径，或勾选「使用默认安装位置（不知道如何选择目录时选此项）」。取消勾选后恢复原路径。升级会沿用识别到的现有安装目录。
