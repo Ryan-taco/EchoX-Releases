@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+<defs><linearGradient id="jade" x2=".9" y2="1"><stop stop-color="#21a58c"/><stop offset="1" stop-color="#064842"/></linearGradient><linearGradient id="fold" x2="1" y2="1"><stop stop-color="#fff2ac"/><stop offset="1" stop-color="#ffb943"/></linearGradient></defs>
+<path fill="url(#jade)" d="M124 18H388Q494 18 494 124V338L338 494H124Q18 494 18 388V124Q18 18 124 18"/>
+<g stroke-linecap="round" fill="none"><path stroke="#92f3cb" stroke-width="32" d="M103 194A161 161 0 0 1 412 230"/><path stroke="#fffdf1" stroke-width="46" d="M320 338a111 111 0 1 1 38-90H204"/><path stroke="#ffdd78" stroke-width="33" d="M100 283q15 78 92 111"/></g>
+<path fill="#052f30" opacity=".32" d="M309 494l24-110q6-45 71-46h90L338 494Z"/><path fill="url(#fold)" d="M338 494V398Q338 338 398 338H494Z"/></svg>

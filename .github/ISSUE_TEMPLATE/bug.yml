@@ -1,0 +1,27 @@
+name: 报告使用问题
+description: 描述操作步骤、实际结果和期望结果
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "反馈公开可见，请先移除真实便签、账号、文件路径和其他隐私信息。"
+  - type: input
+    id: environment
+    attributes:
+      label: 回响版本、Windows 版本和显示缩放
+      placeholder: 例如 0.1.0，Windows 11，175%
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 如何重现
+      description: 请使用虚构内容说明。涉及输入法或贴边时，请标明输入状态和停靠方向。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际发生了什么？你希望看到什么？
+    validations:
+      required: true
