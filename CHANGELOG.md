@@ -1,5 +1,15 @@
 # 版本记录
 
+## [v0.2.0 · Windows 体验版](https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.2.0)
+
+全新安装时，路径栏默认为空。可以浏览文件夹、输入完整路径，或勾选「使用默认安装位置（不知道如何选择目录时选此项）」。取消勾选后恢复原路径。升级会沿用识别到的现有安装目录。
+
+在设置的「关于与更新」中手动检查，或每 24 小时自动检查。可切换稳定版和体验版，选择自动下载、稍后提醒或跳过版本。安装仍需确认。更新前会验证签名，并备份数据库和桌面偏好。
+
+0.1.0 用户请先备份，从托盘彻底退出后手动运行本版安装程序。首次在线升级从 0.2.0 之后的版本开始。Windows x64，需要 WebView2。更新签名用于回响内部校验，安装程序尚无 Windows 发行者签名。
+
+SHA-256  `07859813daaa611fae5e692d3f9a0e1de28d99b443859c9745cd22e5241de88f`
+
 ## [v0.1.0 · Windows 体验版](https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.1.0)
 
 回响（EchoX）首个 Windows x64 体验版。下载 **EchoX-0.1.0-x64-setup.exe**，无需下载 GitHub 自动生成的 Source code 压缩包。
