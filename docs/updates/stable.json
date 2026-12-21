@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/Ryan-taco/EchoX-Releases/releases/download/v0.2.1/EchoX-0.2.1-x64-setup.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU0Q0ek96cXU4bkpqd2hqdnZ1VUNwa1JNRlZUOTVaWE5jUlFpK0lza29yZ09WM0pmTHF6Y3ZQWWdLbnFYQjB1ZDhVV0g3VE1qeUpadTFaOUE2Z1hTamdJZE1YdEh0V0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg3NzcyCWZpbGU6RWNob1gtMC4yLjEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xCjZVRXBWQnI2VitwR0ViSkhTVkFjYkd6UUMvcm9HZExvUHVZTnlCUCs1aVZmTXhOMStpLzRiRys5YXY0dmthZ3VrZXNrY0VidlNHeEwvUGhnK1d0Y0FBPT0K",
-  "notes": "修正新安装目录尚不存在时无法继续的问题。已验证默认路径与自选路径均可进入下一步。\n\n全新安装时，路径栏默认为空。可以浏览文件夹、输入完整路径，或勾选「使用默认安装位置（不知道如何选择目录时选此项）」。取消勾选后恢复原路径。升级会沿用识别到的现有安装目录。\n\n在设置的「关于与更新」中手动检查，或每 24 小时自动检查。可切换稳定版和体验版，选择自动下载、稍后提醒或跳过版本。安装仍需确认。更新前会验证签名，并备份数据库和桌面偏好。\n\n0.1.0 用户请先备份，从托盘彻底退出后手动运行本版安装程序。首次在线升级从 0.2.1 之后的版本开始。Windows x64，需要 WebView2。更新签名用于回响内部校验，安装程序尚无 Windows 发行者签名。",
-  "pub_date": "2026-12-20T17:29:54Z"
+  "url": "https://github.com/Ryan-taco/EchoX-Releases/releases/download/v0.5.1/EchoX-0.5.1-x64-setup.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU0Q0ek96cXU4bkdDVGhyYzVieDBkN0lVVXREWGd6RXdacXkraDhGYldabjk4RUlUQXBJWUxNOTBKZ2FNK2FiT0JxVTlMNDFXRHVnOENNeGFlTTJxdGQ5SGxLTEc3d3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MTcxCWZpbGU6RWNob1gtMC41LjEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCit0UFBJL2N0cms4VStOYXErdTZPb2c5eGpiVXhKRlhEMk9JL2F2S2dhUkI2N0g0QTVUb1A5VDN0OXVwRDhuT3o3WXF0eVBWSE9FTG13ZW5nMll1L0J3PT0K",
+  "pub_date": "2026-12-21T07:08:32Z",
+  "version": "0.5.1",
+  "notes": "# 回响（EchoX）0.5.1 · 分级待办与粘贴修正\n\n- 按 Enter 新建同级，空待办也保留层级。Tab 归入上一条任务，没有上一条时保持顶层。Shift + Enter 新建子待办。\n- Shift + Tab 随时提升一级。光标在行首时也可以按 Backspace 提升，顶层继续按可清除编号、项目符号或复选框。正文中仍正常删字。\n- 多行粘贴按非空行建立同级项，清理行首制表符与多余空白，保留词间空格和可点击网址。按 Ctrl + Z 可一次撤销整次粘贴。\n- 操作按钮新增悬停提示。支持主窗口与桌面同步编辑、十二套模板、快速记录、组合搜索和本机完整备份。\n\nWindows x64，需要 WebView2。建议先备份。手动安装前从托盘彻底退出旧版。已提供应用更新签名，尚无 Windows 发行者签名。Windows 10 尚未实机验证。\n"
 }
