@@ -6,7 +6,7 @@
     <title>回响 EchoX · Windows 桌面便签</title>
     <meta
       name="description"
-      content="让一闪而过的想法留在桌面。回响提供独立便签、贴边收纳、八种模板和到期提醒，支持离线记录。"
+      content="让一闪而过的想法留在桌面。回响提供独立便签、贴边收纳、十二套模板和到期提醒，支持离线记录。"
     />
     <link rel="icon" href="echo.svg" />
     <style>
@@ -397,14 +397,14 @@
           <div class="links">
             <a
               class="cta"
-              href="https://github.com/Ryan-taco/EchoX-Releases/releases/download/v0.2.1/EchoX-0.2.1-x64-setup.exe"
+              href="https://github.com/Ryan-taco/EchoX-Releases/releases/download/v0.5.1/EchoX-0.5.1-x64-setup.exe"
               >↓ 下载 Windows 版</a
             ><a href="#start">快速上手 ↘</a>
           </div>
           <small
-            >v0.2.1 体验版 · x64 · 无 Windows 发行者签名 ·
+            >v0.5.1 体验版 · x64 · 无 Windows 发行者签名 ·
             <a
-              href="https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.2.1"
+              href="https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.5.1"
               >查看校验值与说明</a
             ></small
           >
@@ -425,22 +425,22 @@
           <div class="palette">
             试试换张纸
             <button
-              aria-label="奶油便笺"
+              aria-label="奶油便笺" title="切换为奶油便笺"
               aria-pressed="true"
               style="background: #fff1ad"
             ></button
             ><button
-              aria-label="薄荷方格"
+              aria-label="薄荷方格" title="切换为薄荷方格"
               aria-pressed="false"
               style="background: #baf2d9"
             ></button
             ><button
-              aria-label="手写摘录"
+              aria-label="手写摘录" title="切换为手写摘录"
               aria-pressed="false"
               style="background: #eadcff"
             ></button
             ><button
-              aria-label="珊瑚折角"
+              aria-label="珊瑚折角" title="切换为珊瑚折角"
               aria-pressed="false"
               style="background: #ffd3c2"
             ></button>
@@ -457,14 +457,14 @@
             <p>
               运行回响后，按
               <kbd>Ctrl + Alt + J</kbd>
-              新建桌面便签。直接粘贴截图，或选中文字调整字号、颜色和对齐方式。
+              新建桌面便签。粘贴多行即可建立同级待办。按 Tab 归入上一条，按 Shift + Tab 提升一级。主窗口和桌面便签同步编辑。
             </p>
           </article>
           <article>
             <span>02 / 贴到一边</span>
             <h3>把屏幕留给手头的事</h3>
             <p>
-              拖住左上角的把手移到屏幕边缘。点调色盘，在八套模板中挑选外观，设成标签、细线或图标收纳。
+              拖住左上角的把手移到屏幕边缘。点调色盘，在十二套模板中挑选外观，设成标签、细线或图标收纳。
             </p>
           </article>
           <article>
@@ -479,7 +479,7 @@
           <img
             src="preview.png"
             loading="lazy"
-            alt="回响主窗口，展示薄荷方格便签、富文本编辑工具和八种外观模板"
+            alt="回响主窗口，展示薄荷方格上的分级周计划、编辑栏与模板选择"
           />
         </div>
       </section>
@@ -487,6 +487,10 @@
         <div class="kicker">常见问题</div>
         <h2>使用前，先了解这几件事</h2>
         <details open>
+          <summary>怎样把粘贴的三行变成三个子任务？</summary>
+          <p>在父任务按 Shift + Enter，再粘贴多行文字。每个非空行会成为同级项。Enter 继续同级，Tab 归入上一条，行首 Backspace 或 Shift + Tab 提升一级。行首已是顶层时，Backspace 可清除编号或符号。</p>
+        </details>
+        <details>
           <summary>适合哪种电脑？如何更新？</summary>
           <p>
             面向 Windows 10 / 11 x64，需要 WebView2。已在 Windows 11
@@ -498,7 +502,7 @@
         <details>
           <summary>便签保存在哪里？</summary>
           <p>
-            正文、任务和提醒保存在电脑本地，不需要注册账号。设置中的数据库备份不包含模板、布局、背景图及快捷键等本机偏好。请勿把数据库或私人截图上传到公开反馈区。
+            正文、任务和提醒保存在电脑本地，不需要注册账号。设置中的完整备份包含便签、提醒、模板、布局、背景图和快捷键。请勿把数据库或私人截图上传到公开反馈区。
           </p>
         </details>
         <details>
