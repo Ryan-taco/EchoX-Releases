@@ -1,5 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
-<defs><linearGradient id="jade" x2=".9" y2="1"><stop stop-color="#21a58c"/><stop offset="1" stop-color="#064842"/></linearGradient><linearGradient id="fold" x2="1" y2="1"><stop stop-color="#fff2ac"/><stop offset="1" stop-color="#ffb943"/></linearGradient></defs>
-<path fill="url(#jade)" d="M124 18H388Q494 18 494 124V338L338 494H124Q18 494 18 388V124Q18 18 124 18"/>
-<g stroke-linecap="round" fill="none"><path stroke="#92f3cb" stroke-width="32" d="M103 194A161 161 0 0 1 412 230"/><path stroke="#fffdf1" stroke-width="46" d="M320 338a111 111 0 1 1 38-90H204"/><path stroke="#ffdd78" stroke-width="33" d="M100 283q15 78 92 111"/></g>
-<path fill="#052f30" opacity=".32" d="M309 494l24-110q6-45 71-46h90L338 494Z"/><path fill="url(#fold)" d="M338 494V398Q338 338 398 338H494Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<title>回响 EchoX</title>
+<defs>
+<linearGradient id="bg" x2=".72" y2="1"><stop stop-color="#37a695"/><stop offset=".47" stop-color="#147668"/><stop offset="1" stop-color="#064737"/></linearGradient>
+<linearGradient id="a" x2=".48" y2=".88"><stop stop-color="#effff9"/><stop offset=".99" stop-color="#85ddc1"/></linearGradient>
+<linearGradient id="b" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6f7ee"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#83d8bb"/><stop offset="1" stop-color="#367d69"/></linearGradient>
+<clipPath id="tile"><path d="M64 3C89 3 103 3 114 14S125 39 125 64 125 103 114 114 89 125 64 125 25 125 14 114 3 89 3 64 3 25 14 14 39 3 64 3Z"/></clipPath>
+</defs>
+<g clip-path="url(#tile)">
+<path fill="url(#bg)" d="M0 0h128v128H0z"/>
+<path fill="#004035" opacity=".19" d="M16 105 47 67 21 34 84 57 101 41 128 67v63H41Z"/>
+<path fill="url(#a)" d="M20 33 73 53 47 72Z"/>
+<path fill="url(#c)" d="M39 109 51 60 73 78Z"/>
+<path fill="#057060" d="M44 65 73 51 51 72Z"/>
+<path fill="url(#b)" d="M14 99 48 64 75 50l8-9q6-7 14-4l12 5-16 8-16 25q-4 6-11 8Z"/>
+<path fill="url(#a)" d="m42 15 33 35-27 14Z"/>
+<path fill="#fff" d="M48 64 42 15l16 44Z" opacity=".48"/><path fill="#b1ead8" d="M14 99 50 74l40-25-21 33Z" opacity=".57"/>
+<path fill="#fbba50" d="m96 37 17 6-16 6Z"/>
+<circle cx="90" cy="43" r="2.3" fill="#0b4f46"/>
+</g></svg>

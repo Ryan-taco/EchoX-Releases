@@ -1,0 +1,7 @@
+.brand2{display:inline-flex;align-items:center;gap:calc(var(--s)*.24);--s:35px;line-height:1;white-space:nowrap}
+.brand2 .symbol{width:var(--s);height:var(--s);display:block;flex-shrink:0}
+.brand2 .letter{height:calc(var(--s)*.57);width:auto;display:block}
+header .brand2{--s:40px}
+footer .brand2{--s:32px}
+@media(max-width:910px){header .brand2{--s:33px}}
+@media(max-width:1040px){aside .brand2{--s:32px}}

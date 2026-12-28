@@ -1,5 +1,9 @@
 # 版本记录
 
+## 官网更新
+
+采用飞燕图标与回响 EchoX 字标，增加可拖动的桌面体验与新版设计预览。公开下载仍为 v0.5.1，本次没有发布安装包或更改更新通道。
+
 ## [v0.5.1 · 分级待办与粘贴修正](https://github.com/Ryan-taco/EchoX-Releases/releases/tag/v0.5.1)
 
 - 按 Enter 新建同级，空待办也保留层级。Tab 归入上一条任务，没有上一条时保持顶层。Shift + Enter 新建子待办。

@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+:root{--g:#205e4a;--ink:#1d322d;--mut:#74817d;--line:#e8ece8;--serif:"Noto Serif SC","STSong","SimSun",serif;--sans:"Segoe UI","Noto Sans SC","Microsoft YaHei UI",sans-serif}
+body{font:14px/1.55 var(--sans);color:var(--ink);margin:0;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{color:inherit;font:inherit;background:none;border:none;padding:0}
+button,a{cursor:pointer;text-decoration:none;color:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid #619b80;outline-offset:3px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;transition:background .17s,color .17s,box-shadow .15s,transform .17s}
+i[i]{font-style:normal;font-size:17px;flex:none;display:inline-flex;vertical-align:middle;align-items:center;justify-content:center}
+.brand{display:flex;align-items:center;gap:9px;font:720 22px/1 "Segoe UI",sans-serif;letter-spacing:-1px;color:#1c4338}
+.brand i{width:31px}.brand svg{width:100%}
+h1,h2,h3,p{margin:0}::selection{background:#d3ecda}
+::-webkit-scrollbar{width:6px;height:5px}::-webkit-scrollbar-thumb{background:#83948733;border-radius:10px}
+.mainbtn{background:var(--g);color:white;border-radius:9px;font-weight:550;box-shadow:0 2px 3px #18473114,inset 0 1px #ffffff1f}
+.mainbtn:hover{background:#154c3b;box-shadow:0 4px 12px #18473124}
+#flash{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;transition:all .18s;background:#193d33;color:white;padding:11px 21px;border-radius:10px;z-index:100;box-shadow:0 6px 24px #152f2633;pointer-events:none;max-width:90vw;width:max-content;white-space:normal}
+#flash.show{opacity:1;transform:translate(-50%,0)}
+dialog{border:1px solid #163b291a;border-radius:19px;padding:24px;color:inherit;background:#fffefa;box-shadow:0 20px 90px #0a241e29;width:min(430px,92vw)}
+dialog::backdrop{background:#152d263b;backdrop-filter:blur(4px)}
+dialog .close{float:right;width:30px;height:30px;border-radius:100%;background:#eef1eb}
+dialog h2{font-size:20px;margin-bottom:15px}dialog p{color:#64726d;margin:8px 0}
+dialog .mainbtn{padding:10px 20px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
